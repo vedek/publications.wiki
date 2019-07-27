@@ -1,0 +1,7 @@
+# All Those Fake Computer Science Papers.
+
+Go to [MIT's Fake CompSci Paper Generator](https://pdos.csail.mit.edu/archive/scigen/)
+The rest is self-explanatory.
+Here are some examples:
+1.  [Paper #001](./scimakelatex.25977.Dr+Bheemaiah+Anil+Kumar)
+2.  [Paper #002](./scimakelatex.26087.Dr+Bheemaiah+Anil+Kumar)
